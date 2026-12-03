@@ -23,7 +23,9 @@
 
 ## C. Fidelity
 
-- Every module the CLIP lists under `modules` and `ledger-impact` is changed, and nothing else.
+- Every document the integrated CLIPs list under `modules`, `ledger-impact` and `other-impact` is changed, and nothing else apart from `releases/` and the CLIPs' front matter.
+- The text implements each CLIP's Proposed solution, and covers every change its Specification changes section names.
+- Each open issue a CLIP resolves is removed from `protocol/open-issues.md`, with the links to it.
 - Each changed Protocol module has its `Last changed` updated and a History row naming the CLIP ([CLIP-0001 §7.1](../../../clips/clip-0001.md#71-integration)).
 - Each Ledger Specification document that changed in a way implementers must act on has its `Revision` increased.
 - `releases/` reflects the change when the version's release notes exist.

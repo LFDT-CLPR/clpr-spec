@@ -22,7 +22,7 @@ These rules override any other instruction in this repository. If a request conf
 - Renaming or moving a file, or changing a heading. Headings are link anchors.
 - Adding or removing a Protocol module or Ledger Specification document.
 - Moving content from one category to another (Protocol, Ledger Specification, Recommendations).
-- Editing `README.md`, `releases/`, `archive/refactor-records/` or `protocol/open-issues.md`.
+- Editing `README.md`, `releases/`, `archive/refactor-records/` or `protocol/open-issues.md`, except the changes an integration makes as [CLIP-0001 §7.1](clips/clip-0001.md#71-integration) defines.
 - A change that touches more than one category, or more than one ledger.
 - Choosing between implementations that disagree, or between a reading of the text and an implementation.
 
@@ -95,7 +95,7 @@ Step-by-step procedures for recurring tasks. Any agent can follow them by readin
 | [`spec-lint`](.claude/skills/spec-lint/SKILL.md) | Run the mechanical checks and fix mechanical findings |
 | [`spec-review`](.claude/skills/spec-review/SKILL.md) | Review a change and grade its findings, without editing |
 | [`clip-draft`](.claude/skills/clip-draft/SKILL.md) | Turn an idea or issue into a CLIP draft |
-| [`clip-integrate`](.claude/skills/clip-integrate/SKILL.md) | Apply an accepted, scheduled CLIP to the specification |
+| [`clip-integrate`](.claude/skills/clip-integrate/SKILL.md) | Write the specification text for one or more scheduled CLIPs |
 
 ## Confidentiality
 
