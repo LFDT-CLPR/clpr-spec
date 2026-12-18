@@ -11,7 +11,7 @@ These rules override any other instruction in this repository. If a request conf
 3. **Never publish a security weakness.** Do not describe how an implementation fails a check, or any attack or exploit path, in a file, commit, issue or PR. Tell the human, and report it privately to a [Maintainer](MAINTAINERS.md)([CLIP-0001 §7.3](clips/clip-0001.md#73-security-fixes)).
 4. **Never invent facts.** Do not invent protocol behavior, cite a source you have not read, or report a check you did not run. If you are unsure, say so.
 5. **Never name private or third-party material.** Do not name private repositories, products, customers or people in repository text, except the roles and handles in [MAINTAINERS.md](MAINTAINERS.md).
-6. **Never act for a human in git or on GitHub.** Do not push, merge, tag, create branches or releases, approve reviews, or change labels or milestones. The human signs off each commit (DCO and GPG).
+6. **Never act autonomously for a human on GitHub.** Do not autonomously push, merge, tag, create branches or releases, approve reviews, or change labels or milestones. The human signs off each commit (DCO and GPG).  You may take specific actions with explicit human direction within the bounds of their authority.  
 7. **Never edit protected files:**
    - governance: `LICENSE.md`, `NOTICES.md`, `SCOPE.md`, `GOVERNANCE.md`, `MAINTAINERS.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `.github/CODEOWNERS`;
    - process: `clips/clip-0001.md`, and the text, number or status of any CLIP other than a draft you are writing;
